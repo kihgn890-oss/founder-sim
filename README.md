@@ -1,5 +1,7 @@
 # Founder Sim
 
+![Founder Sim dashboard preview](docs/preview.svg)
+
 Test your own business idea over 12 weeks before spending real money.
 Enter what you'd sell, who buys it, and your price — then make weekly
 decisions (price, stock, marketing) and watch revenue, margin, cash,
